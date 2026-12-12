@@ -9,6 +9,10 @@ A web application for generating and visualizing custom track layouts.
 - Render tracks as 3D meshes
 - Export and import track libraries
 
+## Live Demo
+
+[Run Track Generator](https://yourusername.github.io/track-generator/)
+
 ## Installation
 
 ```bash
