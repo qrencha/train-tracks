@@ -11,7 +11,7 @@ A web application for generating and visualizing custom track layouts.
 
 ## Live Demo
 
-[Run Track Generator](https://qrencha/track-generator/)
+[Run Track Generator](https://qrencha.github.io/track-generator/)
 
 ## Installation
 
