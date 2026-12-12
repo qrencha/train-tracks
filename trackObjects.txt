@@ -151,7 +151,7 @@ const tracksMatrix = {
 
 
 const tracksMatrix = {
-    rows: 5,
+    rows: 8,
     cols: 6,
     start: { row: 5, col: 6 },
     end: { row: 6, col: 6 },
@@ -190,21 +190,3 @@ const tracksMatrix = {
         { row: 6, col: 6, type: "STRAIGHT", direction: "RIGHT" }
     ]
 }
-
-type:"STRAIGHT",direction:"UP"
-type:"STRAIGHT",direction:"DOWN"
-
-type:"STRAIGHT",direction:"LEFT"
-type:"STRAIGHT",direction:"RIGHT"
-
-type:"CURVE",direction:"LEFTFROMUP"
-type:"CURVE",direction:"UPFROMLEFT"
-
-type:"CURVE",direction:"LEFTFROMDOWN"
-type:"CURVE",direction:"DOWNFROMLEFT"
-
-type:"CURVE",direction:"RIGHTFROMUP"
-type:"CURVE",direction:"UPFROMRIGHT"
-
-type:"CURVE",direction:"RIGHTFROMDOWN"
-type:"CURVE",direction:"DOWNFROMRIGHT"

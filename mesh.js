@@ -14,8 +14,16 @@ class TrackMesh {
                 cell
             ])
         );
-        this.cellWidth = width / MESHCOLUMNS - 10;
-        // console.log(this.trackPath)
+
+        this.cellWidth = width / this.cols - 10;
+        this.cellHeight = height / this.rows - 10;
+        console.log('cellWidth',this.cellWidth, 'cellHeight',this.cellHeight)
+
+        this.cellSize = Math.min(
+            this.cellWidth,
+            this.cellHeight
+        )
+        console.log('cellSize',this.cellSize)
 
     }
 
@@ -34,33 +42,33 @@ class TrackMesh {
     layTrack() {
         for (const track of this.trackPath) {
             // console.log(track.col, track.row, track.direction)
-            // square((track.col - 1) * this.cellWidth, (track.row - 1) * this.cellWidth, this.cellWidth)
+            // square((track.col - 1) * this.cellSize, (track.row - 1) * this.cellSize, this.cellSize)
             if (track.type == "CURVE") {
-                let cell = new Track('curve', this.cellWidth);
+                let cell = new Track('curve', this.cellSize);
                 if (track.direction == "LEFTFROMDOWN" || track.direction == "DOWNFROMLEFT") {
                     // 90 degrees counter-clockwise
-                    cell.build((track.col - 1) * this.cellWidth + this.cellWidth / 2, (track.row - 1) * this.cellWidth + this.cellWidth / 2, -HALF_PI)
+                    cell.build((track.col - 1) * this.cellSize + this.cellSize / 2, (track.row - 1) * this.cellSize + this.cellSize / 2, -HALF_PI)
                 }
                 if (track.direction == "LEFTFROMUP" || track.direction == "UPFROMLEFT") {
                     // 90 degrees counter-clockwise
-                    cell.build((track.col - 1) * this.cellWidth + this.cellWidth / 2, (track.row - 1) * this.cellWidth + this.cellWidth / 2, 0)
+                    cell.build((track.col - 1) * this.cellSize + this.cellSize / 2, (track.row - 1) * this.cellSize + this.cellSize / 2, 0)
                 }
                 if (track.direction == "UPFROMRIGHT" || track.direction == "RIGHTFROMUP") {
                     // 90 degrees clockwise
-                    cell.build((track.col - 1) * this.cellWidth + this.cellWidth / 2, (track.row - 1) * this.cellWidth + this.cellWidth / 2, HALF_PI)
+                    cell.build((track.col - 1) * this.cellSize + this.cellSize / 2, (track.row - 1) * this.cellSize + this.cellSize / 2, HALF_PI)
                 }
                 if (track.direction == "DOWNFROMRIGHT" || track.direction == "RIGHTFROMDOWN") {
                     // 180 degrees clockwise or counter-clockwise
-                    cell.build((track.col - 1) * this.cellWidth + this.cellWidth / 2, (track.row - 1) * this.cellWidth + this.cellWidth / 2, PI)
+                    cell.build((track.col - 1) * this.cellSize + this.cellSize / 2, (track.row - 1) * this.cellSize + this.cellSize / 2, PI)
                 }
             }
             if (track.type == "STRAIGHT") {
-                let cell = new Track('straight', this.cellWidth);
+                let cell = new Track('straight', this.cellSize);
                 if (track.direction == "LEFT" || track.direction == "RIGHT") {
-                    cell.build((track.col - 1) * this.cellWidth + this.cellWidth / 2, (track.row - 1) * this.cellWidth + this.cellWidth / 2, HALF_PI)
+                    cell.build((track.col - 1) * this.cellSize + this.cellSize / 2, (track.row - 1) * this.cellSize + this.cellSize / 2, HALF_PI)
                 }
                 if (track.direction == "UP" || track.direction == "DOWN") {
-                    cell.build((track.col - 1) * this.cellWidth + this.cellWidth / 2, (track.row - 1) * this.cellWidth + this.cellWidth / 2, 0)
+                    cell.build((track.col - 1) * this.cellSize + this.cellSize / 2, (track.row - 1) * this.cellSize + this.cellSize / 2, 0)
                 }
             }
         }
@@ -70,7 +78,7 @@ class TrackMesh {
             for (let c = 0; c < this.cols; c++) {
                 // noFill();
                 strokeWeight(1)
-                square(c * this.cellWidth, r * this.cellWidth, this.cellWidth)
+                square(c * this.cellSize, r * this.cellSize, this.cellSize)
             }
         }
     }
@@ -78,11 +86,11 @@ class TrackMesh {
     showCounts() {
         for (let r = 0; r < this.rows; r++) {
             textSize(36)
-            text(this.rowCounts[r], width - 20, this.cellWidth * r + this.cellWidth / 2)
+            text(this.rowCounts[r], this.cols*this.cellSize + 10, this.cellSize * r + this.cellSize / 2)
         }
         for (let c = 0; c < this.cols; c++) {
             textSize(36)
-            text(this.colCounts[c], this.cellWidth * c + this.cellWidth / 2, height)
+            text(this.colCounts[c], this.cellSize * c + this.cellSize / 2, this.rows*this.cellSize+ 40)
         }
     }
     

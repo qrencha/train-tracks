@@ -1,0 +1,213 @@
+
+
+{
+   "tracks":[{
+    "name": "3x3-bottom-5track",
+    "rows":3,
+    "cols":3,
+    "start": {"row":3, "col":3},
+    "end": {"row":1, "col":1},
+    "rowCounts": [2,2,1],
+    "colCounts": [1,2,2],
+    "trackPath":[
+        {"row":3,"col":3,"type":"STRAIGHT","direction":"UP"},
+        {"row":2,"col":3,"type":"CURVE","direction":"LEFTFROMDOWN"},
+        {"row":2,"col":2,"type":"CURVE","direction":"UPFROMRIGHT"},
+        {"row":1,"col":2,"type":"CURVE","direction":"LEFTFROMDOWN"},
+        {"row":1,"col":1,"type":"STRAIGHT","direction":"LEFT"}
+    ]
+},
+
+{
+    "name": "3x3-bottom-7track",
+    "rows":3,
+    "cols":3,
+    "start": {"row":3, "col":3},
+    "end": {"row":3, "col":1},
+    "rowCounts": [2,3,2],
+    "colCounts": [3,2,2],
+    "trackPath":[
+        {"row":3,"col":3,"type":"STRAIGHT","direction":"UP"},
+        {"row":2,"col":3,"type":"CURVE","direction":"LEFTFROMDOWN"},
+        {"row":2,"col":2,"type":"CURVE","direction":"UPFROMRIGHT"},
+        {"row":1,"col":2,"type":"CURVE","direction":"LEFTFROMDOWN"},
+        {"row":1,"col":1,"type":"CURVE","direction":"DOWNFROMRIGHT"},
+        {"row":2,"col":1,"type":"STRAIGHT","direction":"DOWN"},
+        {"row":3,"col":1,"type":"STRAIGHT","direction":"DOWN"}
+    ]
+},
+
+{
+    "name": "3x3-bottom-3track",
+    "rows":3,
+    "cols":3,
+    "start": {"row":3, "col":2},
+    "end": {"row":1, "col":2},
+    "rowCounts": [1,1,1],
+    "colCounts": [0,3,0],
+    "trackPath":[
+        {"row":3,"col":2,"type":"STRAIGHT","direction":"UP"},
+        {"row":2,"col":2,"type":"STRAIGHT","direction":"UP"},
+        {"row":1,"col":2,"type":"STRAIGHT","direction":"UP"}
+    ]
+},
+
+{
+    "name": "3x3-bottom-9track",
+    "rows":3,
+    "cols":3,
+    "start": {"row":3, "col":3},
+    "end": {"row":1, "col":1},
+    "rowCounts": [3,3,3],
+    "colCounts": [3,3,3],
+    "trackPath":[
+        {"row":3,"col":3,"type":"STRAIGHT","direction":"UP"},
+        {"row":2,"col":3,"type":"STRAIGHT","direction":"UP"},
+        {"row":1,"col":3,"type":"CURVE","direction":"LEFTFROMDOWN"},
+        {"row":1,"col":2,"type":"CURVE","direction":"DOWNFROMRIGHT"},
+        {"row":2,"col":2,"type":"STRAIGHT","direction":"DOWN"},
+        {"row":3,"col":2,"type":"CURVE","direction":"LEFTFROMUP"},
+        {"row":3,"col":1,"type":"CURVE","direction":"UPFROMRIGHT"},
+        {"row":2,"col":1,"type":"STRAIGHT","direction":"UP"},
+        {"row":1,"col":1,"type":"STRAIGHT","direction":"UP"}
+    ]
+},
+
+
+{
+    "name": "4x4-bottom-9track",
+    "rows":4,
+    "cols":4,
+    "start": {"row":4, "col":3},
+    "end": {"row":4, "col":1},
+    "rowCounts": [2,3,2,2],
+    "colCounts": [4,2,3,0],
+    "trackPath":[
+        {"row":4,"col":3,"type":"STRAIGHT","direction":"UP"},
+        {"row":3,"col":3,"type":"STRAIGHT","direction":"UP"},
+        {"row":2,"col":3,"type":"CURVE","direction":"LEFTFROMDOWN"},
+        {"row":2,"col":2,"type":"CURVE","direction":"UPFROMRIGHT"},
+        {"row":1,"col":2,"type":"CURVE","direction":"LEFTFROMDOWN"},
+        {"row":1,"col":1,"type":"CURVE","direction":"DOWNFROMRIGHT"},
+        {"row":2,"col":1,"type":"STRAIGHT","direction":"DOWN"},
+        {"row":3,"col":1,"type":"STRAIGHT","direction":"DOWN"},
+        {"row":4,"col":1,"type":"STRAIGHT","direction":"DOWN"}
+    ]
+},
+
+{
+    "name": "5x5-bottom-16track",
+    "rows":5,
+    "cols":5,
+    "start": {"row":5, "col":5},
+    "end": {"row":5, "col":2},
+    "rowCounts": [2,3,4,4,3],
+    "colCounts": [5,3,3,2,3],
+    "trackPath":[
+        {"row":5,"col":5,"type":"STRAIGHT","direction":"UP"},
+        {"row":4,"col":5,"type":"STRAIGHT","direction":"UP"},
+        {"row":3,"col":5,"type":"CURVE","direction":"LEFTFROMDOWN"},
+        {"row":3,"col":4,"type":"CURVE","direction":"DOWNFROMRIGHT"},
+        {"row":4,"col":4,"type":"CURVE","direction":"LEFTFROMUP"},
+        {"row":4,"col":3,"type":"CURVE","direction":"UPFROMRIGHT"},
+        {"row":3,"col":3,"type":"STRAIGHT","direction":"UP"},
+        {"row":2,"col":3,"type":"CURVE","direction":"LEFTFROMDOWN"},
+        {"row":2,"col":2,"type":"CURVE","direction":"UPFROMRIGHT"},
+        {"row":1,"col":2,"type":"CURVE","direction":"LEFTFROMDOWN"},
+        {"row":1,"col":1,"type":"CURVE","direction":"DOWNFROMRIGHT"},
+        {"row":2,"col":1,"type":"STRAIGHT","direction":"DOWN"},
+        {"row":3,"col":1,"type":"STRAIGHT","direction":"DOWN"},
+        {"row":4,"col":1,"type":"STRAIGHT","direction":"DOWN"},
+        {"row":5,"col":1,"type":"CURVE","direction":"RIGHTFROMUP"},
+        {"row":5,"col":2,"type":"CURVE","direction":"DOWNFROMLEFT"}
+    ]
+},
+
+
+{
+    "name": "8x6-bottom-30track",
+    "rows": 8,
+    "cols": 6,
+    "start": { "row": 5, "col": 6 },
+    "end": { "row": 6, "col": 6 },
+    "rowCounts": [4, 3, 5, 4, 4, 3, 4, 3],
+    "colCounts": [7, 4, 5, 6, 6, 2],
+    "trackPath": [
+        { "row": 5, "col": 6, "type": "STRAIGHT", "direction": "LEFT" },
+        { "row": 5, "col": 5, "type": "STRAIGHT", "direction": "LEFT" },
+        { "row": 5, "col": 4, "type": "CURVE", "direction": "UPFROMRIGHT" },
+        { "row": 4, "col": 4, "type": "STRAIGHT", "direction": "UP" },
+        { "row": 3, "col": 4, "type": "CURVE", "direction": "RIGHTFROMDOWN" },
+        { "row": 3, "col": 5, "type": "CURVE", "direction": "UPFROMLEFT" },
+        { "row": 2, "col": 5, "type": "CURVE", "direction": "LEFTFROMDOWN" },
+        { "row": 2, "col": 4, "type": "CURVE", "direction": "UPFROMRIGHT" },
+        { "row": 1, "col": 4, "type": "CURVE", "direction": "LEFTFROMDOWN" },
+        { "row": 1, "col": 3, "type": "STRAIGHT", "direction": "LEFT" },
+        { "row": 1, "col": 2, "type": "STRAIGHT", "direction": "LEFT" },
+        { "row": 1, "col": 1, "type": "CURVE", "direction": "DOWNFROMRIGHT" },
+        { "row": 2, "col": 1, "type": "STRAIGHT", "direction": "DOWN" },
+        { "row": 3, "col": 1, "type": "CURVE", "direction": "RIGHTFROMUP" },
+        { "row": 3, "col": 2, "type": "STRAIGHT", "direction": "RIGHT" },
+        { "row": 3, "col": 3, "type": "CURVE", "direction": "DOWNFROMLEFT" },
+        { "row": 4, "col": 3, "type": "CURVE", "direction": "LEFTFROMUP" },
+        { "row": 4, "col": 2, "type": "STRAIGHT", "direction": "LEFT" },
+        { "row": 4, "col": 1, "type": "CURVE", "direction": "DOWNFROMRIGHT" },
+        { "row": 5, "col": 1, "type": "STRAIGHT", "direction": "DOWN" },
+        { "row": 6, "col": 1, "type": "STRAIGHT", "direction": "DOWN" },
+        { "row": 7, "col": 1, "type": "CURVE", "direction": "RIGHTFROMUP" },
+        { "row": 7, "col": 2, "type": "STRAIGHT", "direction": "RIGHT" },
+        { "row": 7, "col": 3, "type": "CURVE", "direction": "DOWNFROMLEFT" },
+        { "row": 8, "col": 3, "type": "CURVE", "direction": "RIGHTFROMUP" },
+        { "row": 8, "col": 4, "type": "STRAIGHT", "direction": "RIGHT" },
+        { "row": 8, "col": 5, "type": "CURVE", "direction": "UPFROMLEFT" },
+        { "row": 7, "col": 5, "type": "STRAIGHT", "direction": "UP" },
+        { "row": 6, "col": 5, "type": "CURVE", "direction": "RIGHTFROMDOWN" },
+        { "row": 6, "col": 6, "type": "STRAIGHT", "direction": "RIGHT" }
+    ]
+},
+
+{
+    "name": "8x3-bottom-8track",
+    "rows": 8,
+    "cols": 3,
+    "start": { "row": 8, "col": 1 },
+    "end": { "row": 1, "col": 3 },
+    "rowCounts": [2, 1, 1, 1, 1, 1, 1, 2],
+    "colCounts": [1, 8, 1],
+    "trackPath": [
+        { "row": 8, "col": 1, "type": "CURVE", "direction": "RIGHTFROMDOWN" },
+        { "row": 8, "col": 2, "type": "CURVE", "direction": "UPFROMLEFT" },
+        { "row": 7, "col": 2, "type": "STRAIGHT", "direction": "UP" },
+        { "row": 6, "col": 2, "type": "STRAIGHT", "direction": "UP" },
+        { "row": 5, "col": 2, "type": "STRAIGHT", "direction": "UP" },
+        { "row": 4, "col": 2, "type": "STRAIGHT", "direction": "UP" },
+        { "row": 3, "col": 2, "type": "STRAIGHT", "direction": "UP" },
+        { "row": 2, "col": 2, "type": "STRAIGHT", "direction": "UP" },
+        { "row": 1, "col": 2, "type": "CURVE", "direction": "RIGHTFROMDOWN" },
+        { "row": 1, "col": 3, "type": "CURVE", "direction": "UPFROMLEFT" }
+    ]
+},
+
+{
+    "name": "4x6-bottom-8track",
+    "rows": 4,
+    "cols": 6,
+    "start": { "row": 1, "col": 1 },
+    "end": { "row": 4, "col": 5 },
+    "rowCounts": [3, 5, 1, 1],
+    "colCounts": [2, 1, 1, 2, 4, 0],
+    "trackPath": [
+        { "row": 1, "col": 1, "type": "CURVE", "direction": "DOWNFROMLEFT" },
+        { "row": 2, "col": 1, "type": "CURVE", "direction": "RIGHTFROMUP" },
+        { "row": 2, "col": 2, "type": "STRAIGHT", "direction": "RIGHT" },
+        { "row": 2, "col": 3, "type": "STRAIGHT", "direction": "RIGHT" },
+        { "row": 2, "col": 4, "type": "CURVE", "direction": "UPFROMLEFT" },
+        { "row": 1, "col": 4, "type": "CURVE", "direction": "RIGHTFROMDOWN" },
+        { "row": 1, "col": 5, "type": "CURVE", "direction": "DOWNFROMLEFT" },
+        { "row": 2, "col": 5, "type": "STRAIGHT", "direction": "DOWN" },
+        { "row": 3, "col": 5, "type": "STRAIGHT", "direction": "DOWN" },
+        { "row": 4, "col": 5, "type": "STRAIGHT", "direction": "DOWN" }
+    ]
+}
+]
+}
