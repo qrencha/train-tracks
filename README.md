@@ -17,7 +17,7 @@ A web application for generating and visualizing custom track layouts.
 
 ```bash
 git clone https://github.com/qrencha/train-tracks.git
-cd track-generator
+cd train-tracks
 ```
 
 ## Usage
