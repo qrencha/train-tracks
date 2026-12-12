@@ -11,12 +11,12 @@ A web application for generating and visualizing custom track layouts.
 
 ## Live Demo
 
-[Run Track Generator](https://qrencha.github.io/track-generator/)
+[Run Track Generator](https://qrencha.github.io/tain-tracks/)
 
 ## Installation
 
 ```bash
-git clone https://github.com/qrencha/track-generator.git
+git clone https://github.com/qrencha/track-tracks.git
 cd track-generator
 ```
 
